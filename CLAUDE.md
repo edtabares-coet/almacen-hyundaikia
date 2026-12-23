@@ -66,6 +66,15 @@ Modelos con más demanda a priorizar en contenido: Tucson / IX35, Santa Fe, Acce
 - Decisiones del cliente: no mostrar "1 punto de venta" ni conteos de marcas/categorías.
 - Actualización (rama `actualizacion-dic-2026`, preparada 22-dic-2026 a partir de la vista previa `/prueba/` del 27-nov con los ajustes del cliente): colores oficiales de las marcas (Hyundai Blue #002C5F y azul eléctrico #3860BE; Kia Midnight Black #05141F y grises #697279 / #CDD0D2) en lugar del rojo; marca "Almacén / HYUNDAI y KIA"; "originales y homologados"; "Distribución y comercialización de repuestos" en lugar de "Distribuidores autorizados"; mensaje "¿No lo tenemos? Te ayudamos a conseguirlo en todo el país" con nueva pregunta frecuente; crédito "Sitio web desarrollado por CoET S.A.S" en el pie. Se publica al unir la rama a `main`.
 
+## Rediseño (rama `rediseno-dic-2026`, 23-dic-2026, sin publicar)
+
+Pedido de Ed: diseño más natural (que no se vea hecho con IA), mejor SEO y medición de contactos.
+- Estilos en `css/sitio.css` (compartido); scripts en `js/sitio.js` (cotizador, enlaces prellenados, correo) y `js/medicion.js` (medición). Sin estilos ni scripts en línea en las páginas nuevas.
+- Diseño: fondo azul Hyundai plano en la portada (sin degradados), bordes rectos, sin etiquetas en monoespaciado, sin emojis ni "píldoras"; catálogo como lista de texto; sección "El almacén" con la historia desde 2014. Se quitaron de la página las fotos generadas por IA (tenían letreros deformes): **faltan fotos reales** de la fachada, el mostrador, la estantería y el equipo.
+- SEO: páginas `/repuestos-hyundai/` y `/repuestos-kia/` (títulos, descripciones, migas de pan, FAQ con schema), enlazadas desde el inicio y en `sitemap.xml`. Después de publicar, pedir indexación de las dos páginas en Search Console.
+- Medición: `js/medicion.js` tiene `GA_ID`, `GTM_ID` y `CLARITY_ID` vacíos. Con un ID aparece un aviso de cookies (modo de consentimiento de Google: sin aceptación no hay cookies). Eventos: `whatsapp_click` (ubicacion, asesor, repuesto, marca, pagina), `phone_click`, `email_click`, `cotizador_envio`; también van al dataLayer para Tag Manager. En GA4, marcar `whatsapp_click` y `phone_click` como eventos clave y registrar `ubicacion` y `asesor` como dimensiones personalizadas.
+- La política de datos (sección 10) ya describe las cookies de medición; sigue pendiente su revisión legal.
+
 ## Palabras clave de producto (deben verse en el sitio)
 
 - **Motor y sincronización:** partes internas de motor, bujías, kits de sincronización, correas.
