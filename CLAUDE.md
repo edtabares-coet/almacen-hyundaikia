@@ -63,7 +63,8 @@ Modelos con más demanda a priorizar en contenido: Tucson / IX35, Santa Fe, Acce
   - **Privacidad:** la foto nunca sale del dispositivo; no se leen ni envían propietario, cédula ni placa.
   - La licencia de tránsito **no trae transmisión**: solo se detecta si la línea incluye AT/MT; si no, el cliente la elige.
   - El OCR puede confundir caracteres del VIN (8↔S, 0↔O): por eso se pide verificarlo. `HKTarjeta.parse(texto)` permite probar el análisis con texto.
-- Decisiones del cliente: mostrar "Distribuidores autorizados" sin limitar a 2 marcas; no mostrar "1 punto de venta" ni conteos de marcas/categorías.
+- Decisiones del cliente: no mostrar "1 punto de venta" ni conteos de marcas/categorías.
+- Actualización (rama `actualizacion-dic-2026`, preparada 22-dic-2026 a partir de la vista previa `/prueba/` del 27-nov con los ajustes del cliente): colores oficiales de las marcas (Hyundai Blue #002C5F y azul eléctrico #3860BE; Kia Midnight Black #05141F y grises #697279 / #CDD0D2) en lugar del rojo; marca "Almacén / HYUNDAI y KIA"; "originales y homologados"; "Distribución y comercialización de repuestos" en lugar de "Distribuidores autorizados"; mensaje "¿No lo tenemos? Te ayudamos a conseguirlo en todo el país" con nueva pregunta frecuente; crédito "Sitio web desarrollado por CoET S.A.S" en el pie. Se publica al unir la rama a `main`.
 
 ## Palabras clave de producto (deben verse en el sitio)
 
